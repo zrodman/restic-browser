@@ -7,7 +7,7 @@ license = "MIT"
 repository = "https://github.com/emuell/restic-browser"
 default-run = "restic-browser"
 edition = "2021"
-rust-version = "1.78"
+rust-version = "1.94"
 
 [dependencies]
 
@@ -30,11 +30,11 @@ semver = { version = "^1.0", default-features = false }
 lenient_semver = { version = "^0.4" }
 
 # tauri
-tauri = { version = "~2.8", default-features = false, features = ["wry"] }
-tauri-plugin-window-state = { version = "~2.4" }
-tauri-plugin-fs = { version = "~2.4" }
-tauri-plugin-dialog = { version = "~2.4" }
-tauri-plugin-cli = { version = "~2.4" }
+tauri = { version = "~2.13", default-features = false, features = ["wry"] }
+tauri-plugin-window-state = { version = "~2.5" }
+tauri-plugin-fs = { version = "~2.8" }
+tauri-plugin-dialog = { version = "~2.9" }
+tauri-plugin-cli = { version = "~2.5" }
 fix-path-env = { git = "https://github.com/tauri-apps/fix-path-env-rs", rev = "8481725b7ebfc56cdb052d522517421242eac36b" }
 
 # windows
@@ -48,7 +48,7 @@ windows-sys = { version = "^0.61", features = [
 nix = { version = "^0.30", features = ["process", "signal"] }
 
 [build-dependencies]
-tauri-build = { version = "^2.4", default-features = false }
+tauri-build = { version = "^2.8", default-features = false }
 
 # speed up debug builds by slightly compiling all dependent packages with optimizations
 [profile.dev.package."*"]
