@@ -106,7 +106,7 @@ Restic-Browser [OPTIONS]
 
 ### Dependencies
 
-* Follow the [Tauri Prerequisites Docs](https://tauri.app/start/prerequisites/) to install a *C/C++ toolchain* and *Rust* 1.78 or later for your platform.
+* Follow the [Tauri Prerequisites Docs](https://tauri.app/start/prerequisites/) to install a *C/C++ toolchain* and *Rust* 1.94 or later for your platform.
 * Make sure [npm](https://nodejs.org/en/download) *Node* 18 LTS or later is installed.
 * Install [restic](https://github.com/restic/restic/releases/) and make sure it is included in your $PATH. 
   
